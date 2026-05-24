@@ -1,0 +1,174 @@
+[[vroom]]
+arch = "aarch64"
+git-tree-sha1 = "58eb4d9d1b8ddafac21b4772c5b946050af76a3c"
+os = "macos"
+
+    [[vroom.download]]
+    sha256 = "9bf0ff444c1346d8b4d4060511ca3deef044b96241eccc80b54ae18a49923ad5"
+    url = "https://github.com/JuliaBinaryWrappers/vroom_jll.jl/releases/download/vroom-v1.14.0+0/vroom.v1.14.0.aarch64-apple-darwin.tar.gz"
+[[vroom]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "ea0f17e57fc9f89f9302341f48b0ce904695ea60"
+libc = "glibc"
+os = "linux"
+
+    [[vroom.download]]
+    sha256 = "317f797e077194006543c9b67eddebaf531663cd3e8825051871922461337b9e"
+    url = "https://github.com/JuliaBinaryWrappers/vroom_jll.jl/releases/download/vroom-v1.14.0+0/vroom.v1.14.0.aarch64-linux-gnu-cxx11.tar.gz"
+[[vroom]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "5c24a43c88b11c82324b50fb2550606032a023e0"
+libc = "musl"
+os = "linux"
+
+    [[vroom.download]]
+    sha256 = "2b2f6732e96d1473a52e05167af3b666f7bee13fcf51e9002a5c39542d1dde35"
+    url = "https://github.com/JuliaBinaryWrappers/vroom_jll.jl/releases/download/vroom-v1.14.0+0/vroom.v1.14.0.aarch64-linux-musl-cxx11.tar.gz"
+[[vroom]]
+arch = "aarch64"
+git-tree-sha1 = "b9ab04db17a37a1fe57da5dac6780f5002106dbb"
+os = "freebsd"
+
+    [[vroom.download]]
+    sha256 = "5d432e2ce88fa11eecaa5f49d9241267308706d77cdb9d9beb5fdfa1566c4287"
+    url = "https://github.com/JuliaBinaryWrappers/vroom_jll.jl/releases/download/vroom-v1.14.0+0/vroom.v1.14.0.aarch64-unknown-freebsd.tar.gz"
+[[vroom]]
+arch = "armv6l"
+call_abi = "eabihf"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "de72857305b4dd51994e90f2cdf3da0a74a86fb0"
+libc = "glibc"
+os = "linux"
+
+    [[vroom.download]]
+    sha256 = "fd989306e61b17acb16bd475499a38ba67de07dcd79acc605986abde6457bef4"
+    url = "https://github.com/JuliaBinaryWrappers/vroom_jll.jl/releases/download/vroom-v1.14.0+0/vroom.v1.14.0.armv6l-linux-gnueabihf-cxx11.tar.gz"
+[[vroom]]
+arch = "armv6l"
+call_abi = "eabihf"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "996f9f8732b3c522a16febd9f6ab4d934ef56cdf"
+libc = "musl"
+os = "linux"
+
+    [[vroom.download]]
+    sha256 = "6ad636c53ce5351a6e27be4ed509f2aae19700bffa6edc4574865a5c1e4401c3"
+    url = "https://github.com/JuliaBinaryWrappers/vroom_jll.jl/releases/download/vroom-v1.14.0+0/vroom.v1.14.0.armv6l-linux-musleabihf-cxx11.tar.gz"
+[[vroom]]
+arch = "armv7l"
+call_abi = "eabihf"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "b635073459e3bc8771fdcd53a63469df66766a97"
+libc = "glibc"
+os = "linux"
+
+    [[vroom.download]]
+    sha256 = "f691f31014095bbe66d1058cde148df7aeeb74d5dfd8f4186eb23e5430c3205f"
+    url = "https://github.com/JuliaBinaryWrappers/vroom_jll.jl/releases/download/vroom-v1.14.0+0/vroom.v1.14.0.armv7l-linux-gnueabihf-cxx11.tar.gz"
+[[vroom]]
+arch = "armv7l"
+call_abi = "eabihf"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "01f6173072bb831beeaf2e06037150de64f409bf"
+libc = "musl"
+os = "linux"
+
+    [[vroom.download]]
+    sha256 = "c7e71ab2953bea87862c6eb150bd68889aa524e140d78ddc77c3434fccefb36f"
+    url = "https://github.com/JuliaBinaryWrappers/vroom_jll.jl/releases/download/vroom-v1.14.0+0/vroom.v1.14.0.armv7l-linux-musleabihf-cxx11.tar.gz"
+[[vroom]]
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "fc3b55653f40315d907d1681abada1afe99fe309"
+libc = "glibc"
+os = "linux"
+
+    [[vroom.download]]
+    sha256 = "8a3a339e4da59e8a912bb0c41b593a88fd317577d3c9ac7a2a993a3408271289"
+    url = "https://github.com/JuliaBinaryWrappers/vroom_jll.jl/releases/download/vroom-v1.14.0+0/vroom.v1.14.0.i686-linux-gnu-cxx11.tar.gz"
+[[vroom]]
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "43bae21b19466108ea06083e77c3ee220138f934"
+libc = "musl"
+os = "linux"
+
+    [[vroom.download]]
+    sha256 = "573c91b321fc5ac52ba54e060a3bc3c6d6c1cf5ed567b2f4d6d976dde47a51ea"
+    url = "https://github.com/JuliaBinaryWrappers/vroom_jll.jl/releases/download/vroom-v1.14.0+0/vroom.v1.14.0.i686-linux-musl-cxx11.tar.gz"
+[[vroom]]
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "3535511ea891cfc0c9b87b0da0e24bbac572c1ed"
+os = "windows"
+
+    [[vroom.download]]
+    sha256 = "ac9526460661d8c03d02c782a34ff572785fdb12f8b82c2540e3ff6c1ff33b56"
+    url = "https://github.com/JuliaBinaryWrappers/vroom_jll.jl/releases/download/vroom-v1.14.0+0/vroom.v1.14.0.i686-w64-mingw32-cxx11.tar.gz"
+[[vroom]]
+arch = "powerpc64le"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "5650b2a761e0d0c63f0d7777192ff7828bd53f4f"
+libc = "glibc"
+os = "linux"
+
+    [[vroom.download]]
+    sha256 = "1552adf47a95fbfb4621aba5c3afa9e34d8f96af7143fd0aa98ece7201f91091"
+    url = "https://github.com/JuliaBinaryWrappers/vroom_jll.jl/releases/download/vroom-v1.14.0+0/vroom.v1.14.0.powerpc64le-linux-gnu-cxx11.tar.gz"
+[[vroom]]
+arch = "riscv64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "0b5bc251a2b18d6834a5fcda3b91b1aabb32f060"
+libc = "glibc"
+os = "linux"
+
+    [[vroom.download]]
+    sha256 = "fba011dd216829f68847929140a5eb7e3932d76d3a9c6509f5113beae54a7493"
+    url = "https://github.com/JuliaBinaryWrappers/vroom_jll.jl/releases/download/vroom-v1.14.0+0/vroom.v1.14.0.riscv64-linux-gnu-cxx11.tar.gz"
+[[vroom]]
+arch = "x86_64"
+git-tree-sha1 = "78ce92f7f767aa7c76df62893862e04107093db9"
+os = "macos"
+
+    [[vroom.download]]
+    sha256 = "1d9cd1b6eb1d127643840a784a45bea2fbded93e8f6fb4033e4d0c262abb65f1"
+    url = "https://github.com/JuliaBinaryWrappers/vroom_jll.jl/releases/download/vroom-v1.14.0+0/vroom.v1.14.0.x86_64-apple-darwin.tar.gz"
+[[vroom]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "bd3fa91fd537db76dcffb56029daef1df1d5a3ad"
+libc = "glibc"
+os = "linux"
+
+    [[vroom.download]]
+    sha256 = "64a83b5ffb8a5af0205288ef0592f3de6384c8856f59ad6e1c103dfee4efaa9d"
+    url = "https://github.com/JuliaBinaryWrappers/vroom_jll.jl/releases/download/vroom-v1.14.0+0/vroom.v1.14.0.x86_64-linux-gnu-cxx11.tar.gz"
+[[vroom]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "788792c728e4d2de36e53dc92f4add8b4d2c5782"
+libc = "musl"
+os = "linux"
+
+    [[vroom.download]]
+    sha256 = "6f99489af3aad822238db006c9fa9cd404b7e9ab2f9f7af6150feb395d324327"
+    url = "https://github.com/JuliaBinaryWrappers/vroom_jll.jl/releases/download/vroom-v1.14.0+0/vroom.v1.14.0.x86_64-linux-musl-cxx11.tar.gz"
+[[vroom]]
+arch = "x86_64"
+git-tree-sha1 = "08d601042e191e1b9858031bd0b3620c32d80986"
+os = "freebsd"
+
+    [[vroom.download]]
+    sha256 = "a195f0d2fccfbeefdf325a7312b12d9877149e6aad80f9cd7803af812acff5f9"
+    url = "https://github.com/JuliaBinaryWrappers/vroom_jll.jl/releases/download/vroom-v1.14.0+0/vroom.v1.14.0.x86_64-unknown-freebsd.tar.gz"
+[[vroom]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "4316b0bdf920f793ee65aeab35000435d4272106"
+os = "windows"
+
+    [[vroom.download]]
+    sha256 = "ffaf9c450e639883845d3e7505c92e78db2f55b814f119f7198fbca7b5582613"
+    url = "https://github.com/JuliaBinaryWrappers/vroom_jll.jl/releases/download/vroom-v1.14.0+0/vroom.v1.14.0.x86_64-w64-mingw32-cxx11.tar.gz"

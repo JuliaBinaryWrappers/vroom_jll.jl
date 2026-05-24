@@ -1,0 +1,19 @@
+name = "vroom_jll"
+uuid = "62a4a0cf-2cbc-5e0f-8f30-f6cab19063e7"
+version = "1.14.0+0"
+
+[deps]
+JLLWrappers = "692b3bcd-3c85-4b1f-b108-f13ce0eb3210"
+CompilerSupportLibraries_jll = "e66e0078-7015-5450-92f7-15fbd957f2ae"
+GLPK_jll = "e8aa6df9-e6ca-548a-97ff-1f85fc5b8b98"
+OpenSSL_jll = "458c3c95-2e84-50aa-8efc-19380b2a3a95"
+jq_jll = "f8f80db2-c0ba-59e9-a5c3-38d72e3c5ac2"
+Libdl = "8f399da3-3557-5675-b5ff-fb832c97cbdb"
+Artifacts = "56f22d72-fd6d-98f1-02f0-08ddc0907c33"
+
+[compat]
+JLLWrappers = "1.7.0"
+julia = "1.10"
+OpenSSL_jll = "3.0.16"
+Libdl = "< 0.0.1, 1"
+Artifacts = "< 0.0.1, 1"
