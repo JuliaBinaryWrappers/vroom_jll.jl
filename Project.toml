@@ -1,6 +1,6 @@
 name = "vroom_jll"
 uuid = "62a4a0cf-2cbc-5e0f-8f30-f6cab19063e7"
-version = "1.14.0+0"
+version = "1.15.0+0"
 
 [deps]
 JLLWrappers = "692b3bcd-3c85-4b1f-b108-f13ce0eb3210"
